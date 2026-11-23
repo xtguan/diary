@@ -1974,25 +1974,29 @@ html{scroll-behavior:smooth}
   line-height: 1.6;
 }
 
-.meal-prep-dishes {
+.meal-prep-dishes,
+.meal-prep-extras {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin-top: 20px;
 }
-.meal-prep-dish {
+.meal-prep-dish,
+.meal-prep-extra {
   padding: 16px 18px;
   border: 1px solid rgba(79,125,79,0.12);
   border-radius: 12px;
   background: #fcfdfb;
 }
-.meal-prep-dish h3 {
+.meal-prep-dish h3,
+.meal-prep-extra h3 {
   margin: 0 0 6px;
   font-size: 0.92rem;
   font-weight: 800;
   color: #2f3d2d;
 }
-.meal-prep-dish p {
+.meal-prep-dish p,
+.meal-prep-extra p {
   margin: 0;
   color: #5b544d;
   font-size: 0.86rem;
@@ -2114,7 +2118,8 @@ html{scroll-behavior:smooth}
   .meal-prep-card-media { min-height: 0; aspect-ratio: 16/9; }
   .meal-prep-meals { grid-template-columns: 1fr; }
   .meal-prep-kitchen-groups { grid-template-columns: 1fr; }
-  .meal-prep-dishes { grid-template-columns: 1fr; }
+  .meal-prep-dishes,
+  .meal-prep-extras { grid-template-columns: 1fr; }
   .meal-prep-notes { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {

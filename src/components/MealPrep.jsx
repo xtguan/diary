@@ -201,6 +201,20 @@ export default function MealPrep() {
           </div>
         </section>
 
+        {selectedText.components?.length > 0 && (
+          <section className="meal-prep-block">
+            <h2>{selectedText.componentsTitle}</h2>
+            <div className="meal-prep-extras">
+              {selectedText.components.map((component) => (
+                <div className="meal-prep-extra" key={component.name}>
+                  <h3>{component.name}</h3>
+                  <p>{component.detail}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         <section className="meal-prep-block">
           <h2>{selectedText.prepTitle}</h2>
           <ol className="meal-prep-steps">
