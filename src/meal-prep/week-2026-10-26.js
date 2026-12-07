@@ -167,7 +167,7 @@ export default {
       src: meatballsPot,
       caption: {
         en: 'The meatballs, nearly done.',
-        zh: '牛肉丸，快好了。',
+        zh: '牛肉猪肉丸，快好了。',
       },
     },
     {
@@ -209,7 +209,7 @@ export default {
   content: {
     en: {
       weekLabel: 'Week 2 · October 26–November 1, 2026',
-      title: 'Week 2: Meatballs, Mushrooms, and a 12‑Hour Pork',
+      title: 'Week 2: Meatballs, Mushrooms, and a 12-Hour Pork',
       subtitle: 'Lean meatballs, tomato eggs, and chicken that stays juicy.',
       summary:
         'A Saturday of seasoning, searing and slow-cooking: eight dishes, including beef-and-pork meatballs, roast chicken, pork shoulder and tea tree mushrooms after twelve hours in the slow cooker.',
@@ -311,6 +311,14 @@ export default {
             'The home dish I grew up calling fan qie chao dan. Its usual English name is tomato and egg stir-fry: twelve eggs, tomatoes, and a lot of steam. It tastes even better the next day.',
         },
       ],
+      componentsTitle: 'Sauces & dressings',
+      components: [
+        {
+          name: 'Cold-soak sauce',
+          detail:
+            'Paprika, black pepper, chili oil, Hongfantian chopped chili, white sesame, soy sauce, sesame oil, BBQ dry-dip seasoning, garlic powder and onion powder. Strong and salty; use a spoonful per portion.',
+        },
+      ],
       prepTitle: 'The prep day',
       prep: [
         {
@@ -387,16 +395,16 @@ export default {
         },
       ],
       closing:
-        'The fridge is full, the sauce is in a jar, and Wednesday already has an answer.',
+        'The sauce is in a jar, the containers are stacked, and Wednesday already has an answer.',
     },
     zh: {
       weekLabel: '第 2 周 · 2026 年 10 月 26 日–11 月 1 日',
       title: '第 2 周：丸子、菌菇和炖了 12 小时的猪肉',
-      subtitle: '瘦牛肉丸、番茄炒蛋，还有不柴的鸡胸肉。',
+      subtitle: '瘦牛肉猪肉丸、番茄炒蛋，还有不柴的鸡胸肉。',
       summary:
-        '一个周六的调味、煎炒和慢炖：8 道菜，包括牛肉丸、烤鸡、慢炖梅花肉，还有炖了 12 小时的茶树菇和香菇。',
+        '一个周六的调味、煎炒和慢炖：8 道菜，包括牛肉猪肉丸、烤鸡、慢炖梅花肉，还有炖了 12 小时的茶树菇和香菇。',
       intro:
-        '沃尔玛的菜通常在周五晚上或周六早上送到，周六上半天做饭，下半天装盒进冰箱。这一周一共 8 道菜：烤土豆、烤口蘑、烤去骨去皮鸡腿肉、烤鸡胸肉、慢炖梅花肉、牛肉丸、慢炖茶树菇香菇，还有番茄炒蛋。剪鸡皮、拌肉馅、炒 12 颗鸡蛋，再让慢炖锅跑 12 小时。下面的照片基本按顺序来：调味、混合、煎、烤、慢炖、装盒。大部分食材还是来自沃尔玛；只有干辣椒和烧烤调料算特别采购。',
+        '沃尔玛的菜通常在周五晚上或周六早上送到，周六上半天做饭，下半天装盒进冰箱。这一周一共 8 道菜：烤土豆、烤口蘑、烤去骨去皮鸡腿肉、烤鸡胸肉、慢炖梅花肉、牛肉猪肉丸、慢炖茶树菇香菇，还有番茄炒蛋。剪鸡皮、拌肉馅、炒 12 颗鸡蛋，再让慢炖锅跑 12 小时。下面的照片基本按顺序来：调味、混合、煎、烤、慢炖、装盒。大部分食材还是来自沃尔玛；只有干辣椒和烧烤调料算特别采购。',
       sugarNote:
         '这一批蛋白质多、额外加的糖少。冷泡汁负责咸味和辣味，番茄带来一点甜；米饭或面包按份吃。如果你在控糖，把这份备餐当成参考，不是处方。',
       stats: [
@@ -476,7 +484,7 @@ export default {
             '梅花肉小火炖 12 小时，最后浇冷泡汁：甜椒粉、黑胡椒、油泼辣子、红翻天剁辣椒、白芝麻、生抽、香油、烧烤干碟、蒜粉、圆葱粉。味道很重，一勺就够。',
         },
         {
-          name: '牛肉丸子',
+          name: '牛肉猪肉丸子',
           detail:
             '瘦牛肉馅和猪肉馅混合，搓成丸子，在不锈钢锅里煎香再焖熟。分装后冷冻，复热也不会变渣。',
         },
@@ -489,6 +497,14 @@ export default {
           name: '番茄炒蛋',
           detail:
             '我从小叫它番茄炒蛋，英文通常叫 tomato and egg stir-fry。12 颗鸡蛋加番茄，第二天更入味。',
+        },
+      ],
+      componentsTitle: '酱料与沙拉酱',
+      components: [
+        {
+          name: '冷泡汁',
+          detail:
+            'paprika、黑胡椒、辣椒油、洪翻天剁辣椒、白芝麻、生抽、香油、BBQ dry-dip 调料、蒜粉和洋葱粉。味道很重，一份加一勺就够。',
         },
       ],
       prepTitle: '备餐日',
@@ -566,7 +582,7 @@ export default {
           body: '沃尔玛的菜周五晚上或周六早上送到，大部分食材来自那里。只有干辣椒和烧烤调料算我眼里的“特别采购”。',
         },
       ],
-      closing: '冰箱满了，酱汁在罐子里，周三已经有答案了。',
+      closing: '酱汁在罐子里，盒子叠好了，周三已经有答案了。',
     },
   },
 }

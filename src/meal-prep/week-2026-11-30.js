@@ -232,7 +232,7 @@ export default {
   ],
   content: {
     en: {
-      weekLabel: 'Week 7 · November 30-December 6, 2026',
+      weekLabel: 'Week 7 · November 30–December 6, 2026',
       title: 'Week 7: Bento Boxes, Mashed Potatoes, and a Pot of Broth',
       subtitle: 'Lunch and breakfast bentos, mash with a peanut-hummus sauce, and a slow-cooked pot of pork, steak and beef bones.',
       summary:
@@ -406,10 +406,10 @@ export default {
           body: 'The baby potatoes are roasted whole and split, then packed with the lunch boxes. They reheat better than mashed potatoes.',
         },
       ],
-      closing: 'The slow cooker ran all Friday, the oven ran all Saturday, and the fridge is full of boxes with the sauces on the side.',
+      closing: 'Friday was the slow cooker, Saturday was the oven; the boxes are packed and the sauces are on the side.',
     },
     zh: {
-      weekLabel: '第 7 周 · 2026 年 11 月 30 日 - 12 月 6 日',
+      weekLabel: '第 7 周 · 2026 年 11 月 30 日–12 月 6 日',
       title: '第 7 周：便当、土豆泥和一锅汤',
       subtitle: '午餐和早餐便当，花生鹰嘴豆酱土豆泥，还有一锅慢炖猪排、牛排和牛大骨。',
       summary:
@@ -583,7 +583,7 @@ export default {
           body: '小土豆整颗烤熟再切开，装进午餐盒。复热比土豆泥更稳。',
         },
       ],
-      closing: '周五慢炖锅炖了一天，周六烤箱烤了一天，冰箱里装满了盒子，酱料都放在旁边。',
+      closing: '周五是慢炖锅，周六是烤箱；盒子装好了，酱料放在旁边。',
     },
   },
 }

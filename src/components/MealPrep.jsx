@@ -215,6 +215,18 @@ export default function MealPrep() {
           </section>
         )}
 
+        {selectedText.related?.length > 0 && (
+          <p className="meal-prep-related">
+            <span>{selectedText.relatedTitle}: </span>
+            {selectedText.related.map((item, index) => (
+              <span key={item.href}>
+                {index > 0 && ' · '}
+                <a href={item.href}>{item.label}</a>
+              </span>
+            ))}
+          </p>
+        )}
+
         <section className="meal-prep-block">
           <h2>{selectedText.prepTitle}</h2>
           <ol className="meal-prep-steps">

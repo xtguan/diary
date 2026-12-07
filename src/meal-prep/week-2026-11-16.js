@@ -192,7 +192,7 @@ export default {
   ],
   content: {
     en: {
-      weekLabel: 'Week 5 · November 16-22, 2026',
+      weekLabel: 'Week 5 · November 16–22, 2026',
       title: 'Week 5: Eggplant, Chili Oil, and a Slow-Cooker Pork Batch',
       subtitle: 'Roast eggplant, braised eggplant, chicken, mushrooms, potatoes and pork collar.',
       summary:
@@ -289,6 +289,14 @@ export default {
             'Two boxes, four slices, of Farm Boy pork collar. Slow-cooked for 8 hours with ginger slices, ginger powder, onion, black pepper and parsley, then cold-soaked.',
         },
       ],
+      componentsTitle: 'Sauces & dressings',
+      components: [
+        {
+          name: 'Cold-soak sauce',
+          detail:
+            'Soy sauce, sesame oil, scallion, cilantro, seasoning, chili oil, white sesame, chopped parsley and black pepper. Salty and spicy; keep it separate and spoon it over the pork.',
+        },
+      ],
       prepTitle: 'The prep day',
       prep: [
         {
@@ -359,7 +367,7 @@ export default {
       closing: 'The oven and the slow cooker did the heavy work. The fridge is ready for the week.',
     },
     zh: {
-      weekLabel: '第 5 周 · 2026 年 11 月 16-22 日',
+      weekLabel: '第 5 周 · 2026 年 11 月 16–22 日',
       title: '第 5 周：茄子、辣椒油和一锅慢炖梅花肉',
       subtitle: '烤茄子、烧茄子、鸡肉、口蘑、土豆和梅花肉。',
       summary:
@@ -435,6 +443,14 @@ export default {
           name: '慢炖梅花肉',
           detail:
             'Farm Boy 的 2 盒、4 片梅花肉，加生姜片、生姜粉、洋葱碎、黑胡椒和香芹，低火 8 小时，之后冷泡。',
+        },
+      ],
+      componentsTitle: '酱料与沙拉酱',
+      components: [
+        {
+          name: '冷泡汁',
+          detail:
+            '生抽、香油、小葱、香菜、调料、辣椒油、白芝麻、香芹碎和黑胡椒。咸辣口，单独装，吃的时候浇在猪肉上。',
         },
       ],
       prepTitle: '备餐日',

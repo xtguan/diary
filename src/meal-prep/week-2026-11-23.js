@@ -160,11 +160,11 @@ export default {
   ],
   content: {
     en: {
-      weekLabel: 'Week 6 · November 23-29, 2026',
+      weekLabel: 'Week 6 · November 23–29, 2026',
       title: 'Week 6: Slow-Cooker Pork, Beef Short Rib, and a Crunchy Salad',
       subtitle: 'Chicken three ways, air-fryer green beans, mushrooms and a celery-apple salad.',
       summary:
-        'Ten dishes plus a crunchy celery-apple salad, a mashed potato dip and ground flax and hemp seeds. The slow cooker did the pork collar and beef short ribs on Friday; Saturday was chicken, green beans, mushrooms and the salad.',
+        'Ten dishes, including a crunchy celery-apple salad and a mashed potato dip, plus ground flax and hemp seeds. The slow cooker did the pork collar and beef short ribs on Friday; Saturday was chicken, green beans, mushrooms and the salad.',
       intro:
         'This week was built around the slow cooker and the air fryer. Friday was the long cook: four slices of pork collar and beef short ribs, low for 8 hours with ginger, ginger powder, onion, black pepper, parsley, shiitake and shimeji mushrooms. Saturday was the rest: tomato eggs with two cans of tomatoes and fourteen eggs; a celery, apple and nut salad with homemade dressing; chicken breast; air-fryer green beans; roast mushrooms; mashed potato dip; chicken tenders; chicken thighs; and a tray of beef short ribs. I also ground flaxseed and hemp seeds, and cut peppers and broccoli for the lunch boxes. Ten cooked dishes, plus the salad and the dips.',
       sugarNote:
@@ -326,16 +326,16 @@ export default {
           body: 'There is rice and grain in a few of the photos, but it is not one of the ten dishes. It is there to round out the boxes, not to be the main part of the meal.',
         },
       ],
-      closing: 'The slow cooker ran all day Friday, the oven ran all day Saturday, and the fridge is full of containers.',
+      closing: 'Friday was the slow cooker, Saturday was the oven, and the containers are stacked for the week.',
     },
     zh: {
-      weekLabel: '第 6 周 · 2026 年 11 月 23-29 日',
+      weekLabel: '第 6 周 · 2026 年 11 月 23–29 日',
       title: '第 6 周：慢炖梅花肉、牛仔骨和脆沙拉',
       subtitle: '鸡肉三种做法、空气炸锅芸豆、口蘑和芹菜苹果沙拉。',
       summary:
         '10 道菜，外加脆芹菜苹果沙拉、土豆泥蘸料和亚麻籽大麻籽粉。周五慢炖锅做梅花肉和牛仔骨；周六做鸡肉、芸豆、口蘑和沙拉。',
       intro:
-        '这一周围绕慢炖锅和空气炸锅。周五是长炖：4 片梅花肉和牛仔骨，低火 8 小时，加生姜片、生姜粉、洋葱碎、黑胡椒、香芹碎、香菇和鹿茸菇。周六做剩下的：2 罐番茄和 14 颗鸡蛋做番茄炒蛋；芹菜、苹果和坚果碎拌自制沙拉酱；鸡胸肉；空气炸锅干煸芸豆；烤口蘑；土豆泥蘸料；鸡柳；鸡腿；还有一盘烤牛仔骨。另外把亚麻籽和大麻籽打成粉，切了甜椒和西蓝花装午餐盒。10 道熟菜，再加沙拉和蘸料。',
+        '这一周围绕慢炖锅和空气炸锅。周五是长炖：4 片梅花肉和牛仔骨，低火 8 小时，加生姜片、生姜粉、洋葱碎、黑胡椒、香芹碎、香菇和鹿茸菇。周六做剩下的：2 罐番茄和 14 颗鸡蛋做番茄炒蛋；芹菜、苹果和坚果碎拌自制沙拉酱；鸡胸肉；空气炸锅干煸芸豆；烤口蘑；土豆泥蘸料；鸡柳；鸡腿；还有一盘烤牛仔骨。另外把亚麻籽和大麻籽打成粉，切了甜椒和西蓝花装午餐盒。10 道菜，包括沙拉和蘸料，另加亚麻籽大麻籽粉。',
       sugarNote:
         '这一周蛋白质多、蔬菜多，还有一份脆沙拉。慢炖的猪肉和牛肉比较油，所以用沙拉和西蓝花来平衡。土豆泥蘸料和米饭是按份配的，不是主角。如果你在控糖，米饭和土豆的份量保持稳定，和蛋白质、蔬菜一起吃。',
       stats: [
@@ -481,7 +481,7 @@ export default {
           body: '照片里有几碗米饭和杂粮，但它们不算在 10 道菜里。它们是把盒子填满的主食，不是这周的主角。',
         },
       ],
-      closing: '周五慢炖锅炖了一天，周六烤箱烤了一天，冰箱里装满了盒子。',
+      closing: '周五是慢炖锅，周六是烤箱，盒子已经叠好了。',
     },
   },
 }

@@ -168,7 +168,7 @@ export default {
   ],
   content: {
     en: {
-      weekLabel: 'Week 3 · November 2-8, 2026',
+      weekLabel: 'Week 3 · November 2–8, 2026',
       title: 'Week 3: Kimbap, Pie, and a Slow-Cooker Double Batch',
       subtitle: 'Six kimbap rolls, two pork cuts, and a pie that almost crisped.',
       summary:
@@ -282,6 +282,13 @@ export default {
             'Six rolls with rice, spinach, pickled radish, roast carrot, beef, egg pancake, tuna mayo and chili sauce.',
         },
       ],
+      relatedTitle: 'Related recipe',
+      related: [
+        {
+          label: 'Bakery recipe: Blueberry Biscoff Crumble Pie',
+          href: '?recipe=blueberry-biscoff-crumble-pie#bakery',
+        },
+      ],
       prepTitle: 'The prep day',
       prep: [
         {
@@ -361,7 +368,7 @@ export default {
         'The fridge has six kimbap rolls, two kinds of pork, and a pie. Wednesday is covered.',
     },
     zh: {
-      weekLabel: '第 3 周 · 2026 年 11 月 2-8 日',
+      weekLabel: '第 3 周 · 2026 年 11 月 2–8 日',
       title: '第 3 周：紫菜包饭、蓝莓派和一锅两吃的猪肉',
       subtitle: '6 条紫菜包饭、两种猪肉，还有一个差点变脆的派。',
       summary:
@@ -452,6 +459,13 @@ export default {
         {
           name: '紫菜包饭',
           detail: '6 条，馅料有米饭、菠菜、酸萝卜、烤胡萝卜、牛肉、鸡蛋饼、金枪鱼蛋黄酱和辣椒酱。',
+        },
+      ],
+      relatedTitle: '相关配方',
+      related: [
+        {
+          label: '烘焙配方：蓝莓 Biscoff 酥粒派',
+          href: '?recipe=blueberry-biscoff-crumble-pie#bakery',
         },
       ],
       prepTitle: '备餐日',

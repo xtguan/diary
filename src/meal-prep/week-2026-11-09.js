@@ -248,11 +248,11 @@ export default {
   ],
   content: {
     en: {
-      weekLabel: 'Week 4 · November 9-15, 2026',
+      weekLabel: 'Week 4 · November 9–15, 2026',
       title: 'Week 4: Egg Bites and a Very Full Oven',
       subtitle: 'Air-fryer squash, puff-pastry egg bites, and a week of savory containers.',
       summary:
-        'A 12-dish prep built around the oven and air fryer: buttermilk squash, braised eggplant, roast peppers, puff-pastry egg bites, beef meatballs, chicken breast, mushrooms, potatoes, mash, tomato eggs and honey-garlic pork sausage.',
+        'A 12-dish prep built around the oven and air fryer: buttermilk squash, braised eggplant, roast peppers, puff-pastry egg bites, beef-and-pork meatballs, chicken breast, mushrooms, potatoes, mash, tomato eggs and honey-garlic pork sausage.',
       intro:
         'This week’s prep was oven-heavy again. The air fryer handled the buttermilk squash with cinnamon, black pepper and oil. The oven took the potatoes, eggplant, peppers, chicken breast, mushrooms, meatballs, pork sausages and the puff-pastry egg bites. The eggplant was the long one: cut, soaked, marinated in beef broth, roasted, then braised with potatoes, green peppers, pepperoni slices, doubanjiang, chili oil, chopped chili, garlic, scallion, cilantro, soy sauce and sesame oil. I count 12 dishes. There is no strict menu this week; the containers are the menu.',
       sugarNote:
@@ -356,6 +356,21 @@ export default {
           detail: 'Pork sausages roasted with a honey-garlic glaze.',
         },
       ],
+      componentsTitle: 'Sauces & dressings',
+      components: [
+        {
+          name: 'Roast-pepper sauce',
+          detail:
+            'Roasted green peppers and pepperoni with oil, doubanjiang, chili oil, chopped chili, garlic, scallion, cilantro, soy sauce and sesame oil. The same pan makes the sauce that goes over the mash.',
+        },
+      ],
+      relatedTitle: 'Related recipe',
+      related: [
+        {
+          label: 'Bakery recipe: Puff Pastry Bacon Egg Bites',
+          href: '?recipe=puff-pastry-bacon-egg-bites#bakery',
+        },
+      ],
       prepTitle: 'The prep day',
       prep: [
         {
@@ -424,14 +439,14 @@ export default {
         },
       ],
       closing:
-        'The oven did most of the work, the containers are full, and the week has options.',
+        'The oven did most of the work; the containers are stacked and the week has options.',
     },
     zh: {
-      weekLabel: '第 4 周 · 2026 年 11 月 9-15 日',
+      weekLabel: '第 4 周 · 2026 年 11 月 9–15 日',
       title: '第 4 周：鸡蛋酥饼和忙到不行的烤箱',
       subtitle: '空气炸锅南瓜、酥皮鸡蛋饼，还有一冰箱的咸口盒子。',
       summary:
-        '这一周有 12 道菜，主要靠烤箱和空气炸锅：buttermilk 南瓜、烧茄子、烤辣椒、酥皮鸡蛋饼、牛肉丸、鸡胸肉、口蘑、土豆、土豆泥、番茄炒蛋和蜂蜜蒜香猪肉肠。',
+        '这一周有 12 道菜，主要靠烤箱和空气炸锅：buttermilk 南瓜、烧茄子、烤辣椒、酥皮鸡蛋饼、牛肉猪肉丸、鸡胸肉、口蘑、土豆、土豆泥、番茄炒蛋和蜂蜜蒜香猪肉肠。',
       intro:
         '这一周的备餐又是烤箱主场。空气炸锅负责 buttermilk 南瓜，加肉桂粉、黑胡椒和油。烤箱负责土豆、茄子、青椒、鸡胸肉、口蘑、肉丸、猪肉肠和酥皮鸡蛋饼。最费时间的是茄子：切好泡水，用牛肉汤腌，先烤再和土豆、青椒、pepperoni 片、豆瓣酱、油泼辣子、剁辣椒、蒜末、小葱、香菜、生抽和香油一起烧。我算了一下，一共 12 道菜。这一周没有严格菜单，盒子里的东西就是菜单。',
       sugarNote:
@@ -512,6 +527,21 @@ export default {
           detail: '猪肉肠加蜂蜜蒜香酱烤熟。',
         },
       ],
+      componentsTitle: '酱料与沙拉酱',
+      components: [
+        {
+          name: '烤辣椒料汁',
+          detail:
+            '烤青椒和 pepperoni 加食用油、豆瓣酱、油泼辣子、剁辣椒、蒜末、小葱、香菜、生抽和香油。同一锅的味道拿来做土豆泥的料汁。',
+        },
+      ],
+      relatedTitle: '相关配方',
+      related: [
+        {
+          label: '烘焙配方：酥皮培根鸡蛋酥饼',
+          href: '?recipe=puff-pastry-bacon-egg-bites#bakery',
+        },
+      ],
       prepTitle: '备餐日',
       prep: [
         {
@@ -579,7 +609,7 @@ export default {
           body: '这周没有写每天吃什么。鸡蛋酥饼、主菜和配菜就是组件，按当天的心情组合。',
         },
       ],
-      closing: '烤箱干了大部分活，盒子装满了，这一周有得选。',
+      closing: '烤箱干了大部分活；盒子叠好了，这一周有得选。',
     },
   },
 }

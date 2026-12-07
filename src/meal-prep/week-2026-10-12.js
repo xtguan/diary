@@ -73,7 +73,7 @@ export default {
   content: {
     en: {
       weekLabel: 'Week 1 · October 12–18, 2026',
-      title: 'One Sunday, One Week of Food',
+      title: 'Week 1: One Sunday, One Week of Food',
       subtitle: 'Chicken, roast vegetables, and a slow-cooker backup',
       summary:
         'One prep day, seven days of breakfasts, lunches and dinners. Nine dishes, a fridge full of containers, and no “what should I eat?” until next weekend.',
@@ -237,13 +237,17 @@ export default {
           title: 'The treats are part of the plan',
           body: 'Cookies, protein bars and cake are portioned, not forbidden. That is what keeps the week realistic.',
         },
+        {
+          title: 'Photo coverage',
+          body: 'Not every dish was photographed; the gallery is a sample of the prep, not a complete inventory.',
+        },
       ],
       closing:
         'The goal is not a perfect week. It is opening the fridge on Wednesday and having a good answer.',
     },
     zh: {
       weekLabel: '第 1 周 · 2026 年 10 月 12–18 日',
-      title: '一个周日，一周的饭',
+      title: '第 1 周：一个周日，一周的饭',
       subtitle: '鸡肉、烤蔬菜，还有一锅慢炖肉兜底',
       summary:
         '一天备餐，七天早餐、午餐和晚餐。9 道菜，一冰箱保鲜盒，下周之前不用再想“今天吃什么”。',
@@ -401,6 +405,10 @@ export default {
         {
           title: '甜食也是计划的一部分',
           body: '饼干、蛋白棒和粗粮蛋糕都按份装好，不是禁品；这样这一周才过得下去。',
+        },
+        {
+          title: '照片说明',
+          body: '不是每道菜都拍了照；相册是备餐过程的一个样本，不是完整清单。',
         },
       ],
       closing: '目标不是完美的一周。而是周三打开冰箱时，你有一个不错的答案。',
