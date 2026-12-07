@@ -100,7 +100,7 @@ src/
     meal-prep/            served weekly prep photos
     photos/               project and detail images
   photos/                 gallery albums and blog images discovered by Vite globs
-source-photos/            original bakery, meal-prep and project photos (archive)
+source-photos/            original bakery, meal-prep, gallery and project photos (archive)
 scripts/
   generate-sitemap.mjs    writes public/sitemap.xml before each build
 public/                   static files, including og-image.svg and sitemap.xml
@@ -248,9 +248,9 @@ Served images live in `src/assets/meal-prep/`. Entries support the same EN / 中
 
 ## Images and source photos
 
-- Images served by the site live in `src/assets/` (optimized copies) or `src/photos/` (gallery and content images).
-- `source-photos/` keeps the original bakery, meal-prep and project photos for future re-cropping or re-exporting. It is not required at runtime.
-- Keep the served images reasonably sized; phone originals can be much larger than the site needs.
+- Images served by the site live in `src/assets/` (optimized copies) or `src/photos/` (gallery images, optimized to max 1600 px on the long edge).
+- `source-photos/` keeps the original bakery, meal-prep, gallery and project photos for future re-cropping or re-exporting. It is not required at runtime. Gallery originals live in `source-photos/gallery/`.
+- Keep the served images reasonably sized; phone originals can be much larger than the site needs. A full-size gallery pushed `dist/` over GitHub's 2 GB pack limit and broke the Pages deploy; if new gallery photos are added, optimize them into `src/photos/` and keep the originals in `source-photos/gallery/`.
 - `public/` is for static files that should be copied as-is, such as `og-image.svg` and the generated `sitemap.xml`.
 
 ## SEO and sitemap
