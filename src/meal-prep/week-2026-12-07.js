@@ -18,7 +18,7 @@ import pilaf2 from '../assets/meal-prep/week8-pilaf-2.jpg'
 export default {
   slug: 'week-8',
   date: '2026-12-07',
-  thumbnail: bentoBox,
+  thumbnail: greenBeans2,
   photos: [
     {
       src: cherryTomatoes,
@@ -77,13 +77,6 @@ export default {
       },
     },
     {
-      src: greenBeans2,
-      caption: {
-        en: 'The green bean tray, before roasting.',
-        zh: '还没烤的豆角，连盘拍一张。',
-      },
-    },
-    {
       src: chickenDrumsticks,
       caption: {
         en: 'Roast chicken drumsticks.',
@@ -123,6 +116,13 @@ export default {
       caption: {
         en: 'The pilaf, before it goes into the oven.',
         zh: '还没进烤箱的抓饭。',
+      },
+    },
+    {
+      src: bentoBox,
+      caption: {
+        en: 'The lunch bento boxes.',
+        zh: '午餐便当盒。',
       },
     },
   ],
